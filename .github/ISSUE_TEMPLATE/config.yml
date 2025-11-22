@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Temporal Community Slack
+    url: https://t.mp/slack
+    about: Ask questions and discuss Temporal with the community
+  - name: Temporal Forum
+    url: https://community.temporal.io/
+    about: Get help and share knowledge about Temporal

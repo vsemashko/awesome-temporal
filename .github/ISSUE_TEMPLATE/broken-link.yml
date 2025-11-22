@@ -1,0 +1,57 @@
+name: Report Broken Link
+description: Report a broken or outdated link in the awesome-temporal list
+title: "[BROKEN LINK] "
+labels: ["broken-link"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep awesome-temporal up to date! Please provide details about the broken link.
+
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL
+      description: The URL that is broken or not working
+      placeholder: https://example.com/broken-link
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Location in README
+      description: Which section of the README contains this link? (e.g., "Go - Libraries", "Blog posts - Using Temporal")
+      placeholder: Section name
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Issue Type
+      description: What's wrong with the link?
+      options:
+        - Returns 404 Not Found
+        - Returns 403 Forbidden
+        - Domain expired or unavailable
+        - Redirects to unrelated content
+        - Repository archived or deleted
+        - Content removed or moved
+        - Other (explain below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Additional Information
+      description: Any other details or suggestions (e.g., if you know where the content moved to)
+      placeholder: The repository was moved to a new organization...
+
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested Replacement (Optional)
+      description: If you know of a replacement URL or similar resource, please share it
+      placeholder: https://example.com/new-location

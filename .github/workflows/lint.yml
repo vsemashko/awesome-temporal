@@ -1,0 +1,38 @@
+name: Lint Awesome List
+
+on:
+  push:
+    branches:
+      - main
+      - 'claude/**'
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run awesome-lint
+        run: npm run lint
+
+      - name: Check TOC is up to date
+        run: |
+          npm run update-toc
+          if ! git diff --exit-code readme.md; then
+            echo "❌ TOC is out of date. Please run 'npm run update-toc' and commit the changes."
+            exit 1
+          fi

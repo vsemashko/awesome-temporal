@@ -1,0 +1,99 @@
+name: Add New Resource
+description: Suggest a new resource to add to the awesome-temporal list
+title: "[ADD] "
+labels: ["enhancement", "new-resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a new resource! Please fill out the information below.
+
+  - type: input
+    id: url
+    attributes:
+      label: Resource URL
+      description: The URL of the resource you'd like to add
+      placeholder: https://example.com/awesome-temporal-resource
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which section should this resource be added to?
+      options:
+        - Libraries
+        - Tools
+        - Frameworks
+        - Samples
+        - Training Courses
+        - Videos
+        - Podcasts
+        - Blog posts
+        - Go - Samples
+        - Go - Libraries
+        - Go - Tutorials
+        - Go - Blog posts
+        - Go - Videos
+        - TypeScript - Samples
+        - TypeScript - Libraries
+        - TypeScript - Tutorials
+        - TypeScript - Blog posts
+        - TypeScript - Videos
+        - Java - Samples
+        - Java - Libraries
+        - Java - Tutorials
+        - Java - Blog posts
+        - Java - Videos
+        - Python - Samples
+        - Python - Libraries
+        - Python - Tutorials
+        - Python - Blog posts
+        - Python - Videos
+        - .NET - Samples
+        - .NET - Libraries
+        - .NET - Tutorials
+        - .NET - Blog posts
+        - .NET - Videos
+        - PHP - Samples
+        - PHP - Libraries
+        - PHP - Tutorials
+        - PHP - Blog posts
+        - PHP - Videos
+        - Ruby - Samples
+        - Ruby - Libraries
+        - Ruby - Tutorials
+        - Ruby - Blog posts
+        - Clojure
+        - Haskell
+        - Built with Temporal
+        - Other (explain in description)
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Why is this resource awesome? What makes it valuable to the community?
+      placeholder: This resource is awesome because...
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Please confirm the following
+      options:
+        - label: The resource is directly related to Temporal or durable execution
+          required: true
+        - label: The link is working and publicly accessible
+          required: true
+        - label: This resource is not already listed in awesome-temporal
+          required: true
+        - label: The resource is high quality and well-maintained
+          required: true
+        - label: I have read the [contributing guidelines](https://github.com/temporalio/awesome-temporal/blob/main/contributing.md)
+          required: true

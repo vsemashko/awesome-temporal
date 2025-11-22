@@ -1,0 +1,57 @@
+name: Suggest New Section
+description: Propose a new section or reorganization of the awesome-temporal list
+title: "[SECTION] "
+labels: ["enhancement", "structure"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for improving the organization of awesome-temporal? We'd love to hear it!
+
+  - type: input
+    id: section-name
+    attributes:
+      label: Proposed Section Name
+      description: What should the new section be called?
+      placeholder: e.g., "Testing Tools", "Observability", "Security"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: change-type
+    attributes:
+      label: Type of Change
+      description: What kind of change are you proposing?
+      options:
+        - Add new top-level section
+        - Add new subsection to existing section
+        - Reorganize existing content
+        - Merge sections
+        - Rename section
+        - Other (explain below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why would this change improve the awesome-temporal list?
+      placeholder: This section would help organize...
+    validations:
+      required: true
+
+  - type: textarea
+    id: content-examples
+    attributes:
+      label: Example Resources
+      description: What resources would go in this section? (Provide 2-3 examples if available)
+      placeholder: |
+        - https://example.com/resource1
+        - https://example.com/resource2
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Any other information that would help us evaluate this suggestion

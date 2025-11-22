@@ -1,0 +1,24 @@
+name: General Issue
+description: Report a problem or suggest an improvement that doesn't fit other categories
+title: ""
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue or suggestion!
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What would you like to report or suggest?
+      placeholder: Describe the issue or suggestion...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Add any other context, screenshots, or examples that might be helpful
